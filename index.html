@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text" data-en="Raouf" data-ar="رؤف">Raouf</span>
+            </div>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link" data-en="Home" data-ar="الرئيسية">Home</a>
+                <a href="#about" class="nav-link" data-en="About" data-ar="حولي">About</a>
+                <a href="#services" class="nav-link" data-en="Services" data-ar="الخدمات">Services</a>
+                <a href="#skills" class="nav-link" data-en="Skills" data-ar="المهارات">Skills</a>
+                <a href="#projects" class="nav-link" data-en="Projects" data-ar="المشاريع">Projects</a>
+                <a href="#contact" class="nav-link" data-en="Contact" data-ar="اتصل بي">Contact</a>
+            </div>
+            <div class="nav-controls">
+                <div class="language-switcher">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="ar">عربي</button>
+                </div>
+                <button class="dark-mode-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Animated Background -->
+    <div class="animated-bg">
+        <div class="bg-shape shape-1"></div>
+        <div class="bg-shape shape-2"></div>
+        <div class="bg-shape shape-3"></div>
+        <div class="bg-shape shape-4"></div>
+    </div>
+
+    <!-- Home Section -->
+    <section id="home" class="home-section">
+        <div class="container">
+            <div class="home-content">
+                <div class="home-text">
+                    <h1 class="home-title">
+                        <span class="greeting" data-en="Hello, I'm" data-ar="مرحباً، أنا">Hello, I'm</span>
+                        <span class="name">Abdel Raouf Shawki</span>
+                    </h1>
+                    <h2 class="profession" data-en="Laravel Backend Developer" data-ar="مطور Backend متخصص Laravel">Laravel Backend Developer</h2>
+                    <p class="tagline" data-en="I build engaging digital experiences and advanced web applications that combine high performance with creative design" data-ar="أقوم ببناء تجارب رقمية جذابة وتطبيقات ويب متقدمة تجمع بين الأداء العالي والتصميم الإبداعي.">Creating beautiful and functional web experiences</p>
+                    <div class="home-buttons">
+                        <a href="#projects" class="btn btn-primary" data-en="View My Work" data-ar="شاهد أعمالي">View My Work</a>
+                        <a href="#contact" class="btn btn-secondary" data-en="Get In Touch" data-ar="تواصل معي">Get In Touch</a>
+                    </div>
+                </div>
+                <div class="home-image">
+                    <div class="profile-photo">
+                        <!-- <img src="https://via.placeholder.com/400x400/4f46e5/ffffff?text=Profile+Photo" alt="Profile Photo"> -->
+                        <img src="images/photo.jpg.jpg" alt="">
+                        <!-- <div class="photo-frame"></div> -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title" data-en="About Me" data-ar="حولي">About Me</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="about-photo">
+                        <!-- <img src="https://via.placeholder.com/500x500/6366f1/ffffff?text=About+Photo" alt="About Photo"> -->
+                         <img src="images/photo.jpg.jpg" alt="">
+                    </div>
+                </div>
+                <div class="about-text">
+                    <p data-en="I’m a passionate Backend Developer specialized in Laravel. I focus on building scalable, secure, and high-performance web applications that deliver real value to businesses and users.
+With hands-on experience in designing RESTful APIs, integrating databases, and optimizing server-side logic, I love transforming ideas into reliable digital solutions.
+I’m always eager to learn new technologies, improve system architecture, and collaborate with teams to bring innovative projects to life." data-ar="أنا مطوّر Back-End متخصص في Laravel. بحب أعمل تطبيقات ويب سريعة وآمنة وتقدر تكبر بسهولة علشان تدي قيمة حقيقية للشركات والمستخدمين.
+عندي خبرة في تصميم RESTful APIs، ربط قواعد البيانات، وتحسين منطق الـ Server-Side. بحب دايمًا أتعلم تقنيات جديدة وأطوّر من المعمارية بتاعة الأنظمة وأشتغل مع الفرق علشان نطلع مشاريع مبتكرة للنور.">
+                       I’m a passionate Backend Developer specialized in Laravel. I focus on building scalable, secure, and high-performance web applications that deliver real value to businesses and users.
+                        With hands-on experience in designing RESTful APIs, integrating databases, and optimizing server-side logic, I love transforming ideas into reliable digital solutions.
+                        I’m always eager to learn new technologies, improve system architecture, and collaborate with teams to bring innovative projects to life.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <h2 class="section-title" data-en="My Services" data-ar="خدماتي">My Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3 data-en="Web Design" data-ar="تصميم المواقع">Web Design</h3>
+                    <p data-en="Creating beautiful and modern website designs that capture your brand essence and engage your audience." data-ar="إنشاء تصاميم مواقع ويب جميلة وحديثة تعكس جوهر علامتك التجارية وتجذب جمهورك.">
+                        Creating beautiful and modern website designs that capture your brand essence and engage your audience.
+                    </p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 data-en="Web Development" data-ar="تطوير المواقع">Web Development</h3>
+                    <p data-en="Building robust and scalable web applications using the latest technologies and development practices." data-ar="بناء تطبيقات ويب قوية وقابلة للتوسع باستخدام أحدث التقنيات وممارسات التطوير.">
+                        Building robust and scalable web applications using the latest technologies and development practices.
+                    </p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3 data-en="UI Design" data-ar="تصميم واجهات المستخدم">UI Design</h3>
+                    <p data-en="Designing intuitive and user-friendly interfaces that provide exceptional user experiences across all devices." data-ar="تصميم واجهات بديهية وسهلة الاستخدام توفر تجارب مستخدم استثنائية عبر جميع الأجهزة.">
+                        Designing intuitive and user-friendly interfaces that provide exceptional user experiences across all devices.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <h2 class="section-title" data-en="Technical Skills" data-ar="المهارات التقنية">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <div class="skill-icon">
+                        <i class="fab fa-html5"></i>
+                    </div>
+                    <span>HTML</span>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">
+                        <i class="fab fa-css3-alt"></i>
+                    </div>
+                    <span>CSS</span>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">
+                        <i class="fab fa-bootstrap"></i>
+                    </div>
+                    <span>Bootstrap</span>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">
+                        <i class="fab fa-php"></i>
+                    </div>
+                    <span>PHP</span>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <span>SQL</span>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <span>MySQL</span>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">
+                        <i class="fab fa-laravel"></i>
+                    </div>
+                    <span>Laravel</span>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">
+                        <i class="fas fa-cube"></i>
+                    </div>
+                    <span>OOP</span>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">
+                        <i class="fas fa-plug"></i>
+                    </div>
+                    <span>RESTful APIs</span>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">
+                        <i class="fas fa-sync"></i>
+                    </div>
+                    <span>AJAX</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tools Section -->
+    <section id="tools" class="tools-section">
+        <div class="container">
+            <h2 class="section-title" data-en="Development Tools" data-ar="أدوات التطوير">Development Tools</h2>
+            <div class="tools-grid">
+                <div class="tool-item">
+                    <div class="tool-icon">
+                        <i class="fab fa-git-alt"></i>
+                    </div>
+                    <span>Git</span>
+                </div>
+                <div class="tool-item">
+                    <div class="tool-icon">
+                        <i class="fab fa-github"></i>
+                    </div>
+                    <span>GitHub</span>
+                </div>
+                <div class="tool-item">
+                    <div class="tool-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <span>Laragon</span>
+                </div>
+                <div class="tool-item">
+                    <div class="tool-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <span>XAMPP</span>
+                </div>
+                <div class="tool-item">
+                    <div class="tool-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <span>Postman</span>
+                </div>
+                <div class="tool-item">
+                    <div class="tool-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <span>Canva</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programming Concepts Section -->
+    <section id="concepts" class="concepts-section">
+        <div class="container">
+            <h2 class="section-title" data-en="Programming Concepts" data-ar="مفاهيم البرمجة">Programming Concepts</h2>
+            <div class="concepts-grid">
+                <div class="concept-item">
+                    <div class="concept-icon">
+                        <i class="fas fa-sitemap"></i>
+                    </div>
+                    <span>MVC</span>
+                </div>
+                <div class="concept-item">
+                    <div class="concept-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <span>SOLID</span>
+                </div>
+                <div class="concept-item">
+                    <div class="concept-icon">
+                        <i class="fas fa-puzzle-piece"></i>
+                    </div>
+                    <span>Design Patterns</span>
+                </div>
+                <div class="concept-item">
+                    <div class="concept-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <span>PSR</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <h2 class="section-title" data-en="Featured Projects" data-ar="المشاريع المميزة">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/elalamia.png" alt="">
+                        <div class="project-overlay">
+                            <a href="https://elalamia.net/" class="project-link">
+                                <i class="fas fa-external-link-alt"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 data-en="Website for the global company" data-ar="موقع لشركه العالميه">Website for the global company</h3>
+                        <p data-en="The website for the global company is a site to describe the company, its work, and to showcase the company's products." 
+                        data-ar="موقع لشركه العالميه هو موقع لوصف الشركه و اعمالها و عرض منتجات الشركه ">
+                            The website for the global company is a site to describe the company, its work, and to showcase the company's products.
+                        </p>
+                        <div class="project-tech">
+                            <span>Laravel</span>
+                            <span>Html</span>
+                            <span>Css</span>
+                            <span>MySQL</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                       <img src="images/vento.png" alt="">
+                        <div class="project-overlay">
+                            <a href="https://github.com/AbdelRaoufShawki/Vento_Sofio" class="project-link">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 data-en="Vento_Sofio" data-ar="فينتو سفيو">Vento_Sofio</h3>
+                        <p data-en="A company that provides software and electronic services, whether it's website design, mobile application design, or graphic design."
+                         data-ar="شركه بتقدم خدمات برمجيه و خدمات الكترونيه ان كان تصميم مواقع ويب او موبايل ابلكيشن او تصميم ديزاين">
+                           A company that provides software and electronic services, whether it's website design, mobile application design, or graphic design.
+                        </p>
+                        <div class="project-tech">
+                            <span>Hrml</span>
+                            <span>css</span>
+                            <span>Bootstrap</span>
+                            <span>JavaScript</span>
+                            <span>larvel</span>
+                            <span>MySQL</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/foater.png" alt="">
+                        <div class="project-overlay">
+                            <a href="https://github.com/AbdelRaoufShawki/Foater" class="project-link">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 data-en="Foater system" data-ar="سيستم فواتير">Foater system</h3>
+                        <p data-en="Invoicing system for calculating store invoices, adding customers and employees, tracking cash outgoings and incomings, and printing reports." 
+                        data-ar="سيستم فواتير لحساب فواتير المحل و اضافه عملاء و موظفين و حساب المال الخارج و الداخل و طباعه التقارير">
+                            Invoicing system for calculating store invoices, adding customers and employees, tracking cash outgoings and incomings, and printing reports.
+                        </p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>Laravel</span>
+                            <span>MySQL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title" data-en="Get In Touch" data-ar="تواصل معي">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4 data-en="Email" data-ar="البريد الإلكتروني">Email</h4>
+                            <p>abdelraoufshawki@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4 data-en="Phone" data-ar="الهاتف">Phone</h4>
+                            <p>+20 (122) 715-1085</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4 data-en="Location" data-ar="الموقع">Location</h4>
+                            <p data-en="Cairo Eypt" data-ar="القاهره  مصر">Cairo Eypt</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://linkedin.com/in/abdel-raouf-shawki-053735328 " class="social-link">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://github.com/AbdelRaoufShawki" class="social-link">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://wa.me/qr/QFSBJC2EM5RQO1" class="social-link">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="https://www.instagram.com/raouf_sh0?igsh=emtsemNoeWhibnQx" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.facebook.com/share/17REX1qa4B/" class="social-link">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" required>
+                            <label for="name" data-en="Your Name" data-ar="اسمك">Your Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" required>
+                            <label for="email" data-en="Your Email" data-ar="بريدك الإلكتروني">Your Email</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" required>
+                            <label for="subject" data-en="Subject" data-ar="الموضوع">Subject</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                            <label for="message" data-en="Your Message" data-ar="رسالتك">Your Message</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary" data-en="Send Message" data-ar="إرسال الرسالة">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p data-en="© 2024 Your Name. All rights reserved." data-ar="© 2024 اسمك. جميع الحقوق محفوظة.">
+                © 2024 Your Abdel Raouf. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
+
